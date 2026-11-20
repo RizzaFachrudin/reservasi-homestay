@@ -182,3 +182,12 @@ Authorization: Bearer {{adminToken}}
 POST {{baseUrl}}/admin/reservations/8/check-out
 Authorization: Bearer {{adminToken}}
 
+### 25. Admin - Get Dashboard Operational & Revenue Stats (M8 - SF-11)
+GET {{baseUrl}}/admin/dashboard
+Authorization: Bearer {{adminToken}}
+
+### 26. Admin - Get Monthly Revenue Report (M8 - SF-17, BR-16)
+GET {{baseUrl}}/admin/reports/monthly?month=11&year=2026
+Authorization: Bearer {{adminToken}}
+
+

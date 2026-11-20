@@ -3,7 +3,7 @@
 **Project:** Sistem Informasi Reservasi Homestay  
 **Repository:** https://github.com/RizzaFachrudin/reservasi-homestay  
 **Periode Pengerjaan:** Oktober 2026 - November 2026  
-**Status Terkini:** Milestone 7 (M7) - Admin Monitoring, Check-in & Check-out - **COMPLETED**
+**Status Terkini:** Milestone 8 (M8) - Admin Dashboard Statistik & Laporan Bulanan - **COMPLETED**
 
 ---
 
@@ -551,11 +551,12 @@
 | SF-15 | Kelola Reservasi Masuk (Admin) | ✅ DONE | `GET /api/admin/reservations`, `GET /api/admin/reservations/:id` + halaman `/admin/reservations` (filter status, rentang tanggal Check-in, pencarian, paginasi, nomor unit kamar, & modal detail) |
 | SF-16 | Check-in & Check-out System (Admin) | ✅ DONE | `GET /api/admin/checkin/lookup`, `POST /api/admin/reservations/:id/check-in` (BR-10, mulai 13:00 WIB), `POST /api/admin/reservations/:id/check-out` (BR-11, 11:00–12:00 WIB) + halaman `/admin/checkin` |
 
-### Milestone 8 (M8): Admin Dashboard Statistik & Laporan Pendapatan ❌
+### Milestone 8 (M8): Admin Dashboard Statistik & Laporan Bulanan ✅
 
 | No | System Feature | Status | Keterangan |
 |----|----------------|--------|------------|
-| SF-11 / SF-17 | Admin Dashboard Statistik & Laporan Bulanan | ❌ NOT STARTED | Backend + Frontend belum |
+| SF-11 | Dashboard Admin Operasional | ✅ DONE | `GET /api/admin/dashboard` + pembaruan `/admin` (`Dashboard.tsx`): tingkat okupansi unit hari ini, check-in/check-out hari ini (reservasi & unit), pending, pendapatan bulan berjalan (`BR-16`), okupansi per tipe kamar, & antrean operasional harian |
+| SF-17 | Laporan Pendapatan Bulanan | ✅ DONE | `GET /api/admin/reports/monthly?month=&year=` + halaman `/admin/reports` (rekap per tipe kamar, rincian transaksi Settlement berdasarkan bulan `check_in_date`, cetak `window.print()`, & ekspor CSV) |
 
 ---
 
@@ -589,8 +590,8 @@
 - **M5:** ✅ 100% (SF-7 done)
 - **M6:** ✅ 100% (SF-8, SF-9 done)
 - **M7:** ✅ 100% (SF-15, SF-16 done)
-- **M8:** ❌ 0% (SF-11, SF-17 remaining)
-- **Total:** 88.2% (15/17 PRD System Features completed)
+- **M8:** ✅ 100% (SF-11, SF-17 done)
+- **Total:** 100% (17/17 PRD System Features completed — Ready for M9 Final QA)
 
 ---
 
