@@ -3,6 +3,7 @@ import { authenticateToken, authorizeRoles } from '../middlewares/auth.middlewar
 import { FacilityController } from '../controllers/facility.controller';
 import { RoomController } from '../controllers/room.controller';
 import reservationController from '../controllers/reservation.controller';
+import reportController from '../controllers/report.controller';
 import upload from '../config/multer.config';
 
 const router = Router();
@@ -42,5 +43,9 @@ router.get('/reservations/:id', (req, res) => reservationController.getAdminRese
 router.get('/checkin/lookup', (req, res) => reservationController.lookupCheckIn(req, res));
 router.post('/reservations/:id/check-in', (req, res) => reservationController.checkInReservation(req, res));
 router.post('/reservations/:id/check-out', (req, res) => reservationController.checkOutReservation(req, res));
+
+// Admin Dashboard & Monthly Reports (SF-11, SF-17, BR-16)
+router.get('/dashboard', (req, res) => reportController.getDashboardStats(req, res));
+router.get('/reports/monthly', (req, res) => reportController.getMonthlyReport(req, res));
 
 export default router;
