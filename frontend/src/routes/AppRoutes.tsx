@@ -16,6 +16,7 @@ import AdminRoomGallery from '../pages/admin/RoomGallery';
 import AdminFacilities from '../pages/admin/Facilities';
 import AdminReservations from '../pages/admin/Reservations';
 import AdminCheckIn from '../pages/admin/CheckIn';
+import AdminReports from '../pages/admin/Reports';
 
 export const AppRoutes = () => {
   return (
@@ -80,6 +81,11 @@ export const AppRoutes = () => {
         <Route path="/admin/checkin" element={
           <ProtectedRoute roles={['Admin']}>
             <AdminCheckIn />
+          </ProtectedRoute>
+        } />
+        <Route path="/admin/reports" element={
+          <ProtectedRoute roles={['Admin']}>
+            <AdminReports />
           </ProtectedRoute>
         } />
       </Routes>

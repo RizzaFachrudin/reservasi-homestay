@@ -11,6 +11,7 @@ import {
   ExternalLink,
   Menu,
   X,
+  LucideIcon,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
@@ -30,13 +31,18 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children, title, subtitle }) 
     navigate('/login');
   };
 
-  const navItems = [
+  const navItems: {
+    to: string;
+    label: string;
+    icon: LucideIcon;
+    end?: boolean;
+  }[] = [
     { to: '/admin', label: 'Dashboard', icon: LayoutDashboard, end: true },
     { to: '/admin/rooms', label: 'Kelola Kamar', icon: BedDouble },
     { to: '/admin/facilities', label: 'Kelola Fasilitas', icon: Sparkles },
     { to: '/admin/reservations', label: 'Reservasi Masuk', icon: CalendarDays },
     { to: '/admin/checkin', label: 'Check-in & Check-out', icon: UserCheck },
-    { to: '/admin/reports', label: 'Laporan Pendapatan', icon: FileBarChart, comingSoon: true },
+    { to: '/admin/reports', label: 'Laporan Pendapatan', icon: FileBarChart },
   ];
 
   return (
@@ -51,7 +57,7 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children, title, subtitle }) 
 
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 w-64 bg-white border-r border-stone-200 flex flex-col transition-transform duration-200 lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-50 w-64 bg-white border-r border-stone-200 flex flex-col transition-transform duration-200 lg:translate-x-0 print:hidden ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
@@ -79,23 +85,6 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children, title, subtitle }) 
           </p>
           {navItems.map((item) => {
             const Icon = item.icon;
-            if (item.comingSoon) {
-              return (
-                <div
-                  key={item.to}
-                  className="flex items-center justify-between px-3 py-2.5 rounded-xl text-stone-400 text-sm font-medium cursor-not-allowed select-none"
-                  title="Akan tersedia pada milestone berikutnya"
-                >
-                  <div className="flex items-center gap-3">
-                    <Icon size={18} />
-                    <span>{item.label}</span>
-                  </div>
-                  <span className="text-[10px] bg-stone-100 text-stone-400 px-1.5 py-0.5 rounded">
-                    Segera
-                  </span>
-                </div>
-              );
-            }
             return (
               <NavLink
                 key={item.to}
@@ -145,9 +134,9 @@ const AdminLayout: React.FC<AdminLayoutProps> = ({ children, title, subtitle }) 
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 flex flex-col min-w-0 lg:pl-64">
+      <div className="flex-1 flex flex-col min-w-0 lg:pl-64 print:pl-0">
         {/* Header */}
-        <header className="h-16 bg-white border-b border-stone-200 px-4 sm:px-8 flex items-center justify-between sticky top-0 z-30">
+        <header className="h-16 bg-white border-b border-stone-200 px-4 sm:px-8 flex items-center justify-between sticky top-0 z-30 print:hidden">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setSidebarOpen(true)}
