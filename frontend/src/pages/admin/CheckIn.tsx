@@ -206,13 +206,13 @@ const AdminCheckIn: React.FC = () => {
   return (
     <AdminLayout
       title="Check-in & Check-out Tamu"
-      subtitle="Verifikasi kode tiket reservasi, serah terima kunci unit kamar, dan penyelesaian masa menginap (SF-16)"
+      subtitle="Verifikasi kode tiket reservasi, serah terima kunci unit kamar, dan penyelesaian masa menginap"
     >
       {/* Operational Hours Banner */}
       <div className="bg-gradient-to-r from-sage-dark via-wood to-wood rounded-3xl p-5 sm:p-6 text-white shadow-sm mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider bg-white/15 px-3 py-1 rounded-full">
-            <Clock size={13} /> Ketentuan Waktu Operasional (PRD BR-10 & BR-11)
+            <Clock size={13} /> Ketentuan Waktu Operasional
           </div>
           <h2 className="font-serif text-xl sm:text-2xl font-bold">
             Meja Resepsionis Check-in & Check-out
@@ -356,9 +356,9 @@ const AdminCheckIn: React.FC = () => {
                     </span>
                     <h4 className="font-serif text-lg sm:text-xl font-bold">
                       {eligibility.canCheckIn
-                        ? 'Memenuhi Syarat Check-in Hari Ini (BR-10)'
+                        ? 'Memenuhi Syarat Check-in Hari Ini'
                         : eligibility.canCheckOut
-                        ? 'Tamu Sedang Menginap — Siap untuk Check-out (BR-11)'
+                        ? 'Tamu Sedang Menginap — Siap untuk Check-out'
                         : 'Tidak Dapat Diproses Check-in Saat Ini'}
                     </h4>
                   </div>
@@ -612,7 +612,7 @@ const AdminCheckIn: React.FC = () => {
                     <th className="py-3.5 px-4">Tamu Menginap</th>
                     <th className="py-3.5 px-4">Kamar & Nomor Unit</th>
                     <th className="py-3.5 px-4">Jadwal Check-out</th>
-                    <th className="py-3.5 px-4 text-right">Aksi Check-out (BR-11)</th>
+                    <th className="py-3.5 px-4 text-right">Aksi Check-out</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-stone-100 text-xs sm:text-sm">
@@ -696,7 +696,7 @@ const AdminCheckIn: React.FC = () => {
                   <th className="py-3.5 px-4">Data Tamu</th>
                   <th className="py-3.5 px-4">Kamar & Nomor Unit</th>
                   <th className="py-3.5 px-4">Jadwal Menginap</th>
-                  <th className="py-3.5 px-4 text-right">Aksi Check-in (BR-10)</th>
+                  <th className="py-3.5 px-4 text-right">Aksi Check-in</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-100 text-xs sm:text-sm">

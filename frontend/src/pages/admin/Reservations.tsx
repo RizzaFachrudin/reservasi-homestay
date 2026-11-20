@@ -263,7 +263,7 @@ const AdminReservations: React.FC = () => {
   return (
     <AdminLayout
       title="Reservasi Masuk"
-      subtitle="Pantau seluruh pesanan kamar, alokasi nomor unit, dan status pembayaran tamu (SF-15)"
+      subtitle="Pantau seluruh pesanan kamar, alokasi nomor unit, dan status pembayaran tamu"
     >
       {/* Top Operational Banner */}
       <div className="bg-gradient-to-r from-wood to-sage-dark rounded-3xl p-5 sm:p-6 text-white shadow-sm mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -659,7 +659,7 @@ const AdminReservations: React.FC = () => {
                                 disabled={isProcessing}
                                 onClick={() => handleQuickCheckIn(res)}
                                 className="inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-1.5 rounded-xl transition disabled:opacity-50"
-                                title="Konfirmasi Check-in Tamu (BR-10)"
+                                title="Konfirmasi Check-in Tamu"
                               >
                                 <UserCheck size={14} />
                                 {isProcessing ? '...' : 'Check-in'}
@@ -672,7 +672,7 @@ const AdminReservations: React.FC = () => {
                                 disabled={isProcessing}
                                 onClick={() => handleQuickCheckOut(res)}
                                 className="inline-flex items-center gap-1 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3 py-1.5 rounded-xl transition disabled:opacity-50"
-                                title="Proses Check-out Tamu (BR-11)"
+                                title="Proses Check-out Tamu"
                               >
                                 <LogOut size={14} />
                                 {isProcessing ? '...' : 'Check-out'}
@@ -873,7 +873,7 @@ const AdminReservations: React.FC = () => {
                 }`}
               >
                 <p className="font-bold mb-1">
-                  Status Verifikasi Operasional (BR-10 / BR-11):
+                  Status Verifikasi Operasional:
                 </p>
                 <p>
                   {selectedReservation.eligibility.canCheckIn

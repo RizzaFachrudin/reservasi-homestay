@@ -103,7 +103,7 @@ export class ReservationService {
         canCheckIn: false,
         canCheckOut: false,
         code: 'CHECKIN_DATE_PASSED',
-        reason: `Tanggal Check-in reservasi ini (${checkInStr}, Check-out ${checkOutStr}) tidak sesuai dengan tanggal hari ini (${todayWib}). Sesuai aturan BR-10, Check-in wajib dilakukan pada tanggal Check-in.`,
+        reason: `Tanggal Check-in reservasi ini (${checkInStr}, Check-out ${checkOutStr}) tidak sesuai dengan tanggal hari ini (${todayWib}). Check-in wajib dilakukan pada tanggal Check-in yang terjadwal.`,
         todayWib,
       };
     }

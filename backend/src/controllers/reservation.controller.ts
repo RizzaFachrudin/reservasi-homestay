@@ -433,7 +433,7 @@ export class ReservationController {
       if (msg.startsWith('CHECKIN_NOT_ELIGIBLE:')) {
         const parts = msg.split(':');
         const code = parts[1] || 'INELIGIBLE';
-        const reason = parts.slice(2).join(':') || 'Reservasi tidak memenuhi syarat Check-in (BR-10)';
+        const reason = parts.slice(2).join(':') || 'Reservasi tidak memenuhi syarat Check-in';
         sendError(res, reason, 400, { code, reason });
         return;
       }
