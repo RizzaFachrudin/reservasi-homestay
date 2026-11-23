@@ -5,6 +5,7 @@ import Register from '../pages/auth/Register';
 import Home from '../pages/public/Home';
 import Rooms from '../pages/public/Rooms';
 import RoomDetail from '../pages/public/RoomDetail';
+import About from '../pages/public/About';
 import Booking from '../pages/guest/Booking';
 import Payment from '../pages/guest/Payment';
 import Reservations from '../pages/guest/Reservations';
@@ -27,6 +28,7 @@ export const AppRoutes = () => {
         <Route path="/rooms" element={<Rooms />} />
         <Route path="/search" element={<Rooms />} />
         <Route path="/rooms/:id" element={<RoomDetail />} />
+        <Route path="/about" element={<About />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
 

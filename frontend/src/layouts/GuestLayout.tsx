@@ -33,6 +33,7 @@ const GuestLayout: React.FC<LayoutProps> = ({ children, fullWidth = false }) => 
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="hover:text-sage transition">Beranda</Link></li>
               <li><Link to="/rooms" className="hover:text-sage transition">Daftar Kamar</Link></li>
+              <li><Link to="/about" className="hover:text-sage transition">Tentang Kami</Link></li>
               <li><Link to="/reservations" className="hover:text-sage transition">Riwayat Reservasi</Link></li>
             </ul>
           </div>

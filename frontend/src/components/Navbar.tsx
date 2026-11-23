@@ -21,6 +21,7 @@ const Navbar: React.FC = () => {
     <>
       <NavLink to="/" end className={linkClass} onClick={() => setOpen(false)}>Beranda</NavLink>
       <NavLink to="/rooms" className={linkClass} onClick={() => setOpen(false)}>Kamar</NavLink>
+      <NavLink to="/about" className={linkClass} onClick={() => setOpen(false)}>Tentang Kami</NavLink>
       {isAuthenticated && (
         <NavLink to="/reservations" className={linkClass} onClick={() => setOpen(false)}>Riwayat Reservasi</NavLink>
       )}
