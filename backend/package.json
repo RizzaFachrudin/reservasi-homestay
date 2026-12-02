@@ -11,9 +11,15 @@
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
     "seed": "tsx src/database/seed.ts",
-    "test": "jest"
+    "test": "jest",
+    "test:coverage": "jest --coverage"
   },
-  "keywords": ["homestay", "reservation", "express", "typescript"],
+  "keywords": [
+    "homestay",
+    "reservation",
+    "express",
+    "typescript"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
@@ -34,12 +40,17 @@
     "@types/bcrypt": "^5.0.2",
     "@types/cors": "^2.8.17",
     "@types/express": "^4.17.21",
+    "@types/jest": "^30.0.0",
     "@types/jsonwebtoken": "^9.0.7",
     "@types/multer": "^1.4.12",
     "@types/node": "^22.7.5",
     "@types/node-cron": "^3.0.11",
     "@types/pdfkit": "^0.13.5",
+    "@types/supertest": "^7.2.1",
+    "jest": "^30.5.2",
     "prisma": "^5.20.0",
+    "supertest": "^7.3.2",
+    "ts-jest": "^29.4.15",
     "tsx": "^4.19.1",
     "typescript": "^5.6.3"
   }

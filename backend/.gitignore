@@ -6,6 +6,7 @@ yarn-error.log*
 
 # Environment variables
 .env
+.env.test
 .env.local
 .env.*.local
 
@@ -16,6 +17,7 @@ build/
 # Uploads
 uploads/*
 !uploads/.gitkeep
+uploads-test/
 
 # IDE
 .vscode/

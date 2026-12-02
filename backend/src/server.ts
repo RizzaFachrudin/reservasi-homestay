@@ -15,7 +15,9 @@ import { startExpireReservationsJob } from './jobs/expire-reservations.job';
   return this.toString();
 };
 
-dotenv.config();
+if (process.env.NODE_ENV !== 'test') {
+  dotenv.config();
+}
 
 const app: Application = express();
 const PORT = process.env.PORT || 5000;
@@ -64,10 +66,12 @@ app.use((_req: Request, res: Response) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`🚀 Server running on port ${PORT}`);
-  console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
-  startExpireReservationsJob();
-});
+if (process.env.NODE_ENV !== 'test') {
+  app.listen(PORT, () => {
+    console.log(`🚀 Server running on port ${PORT}`);
+    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+    startExpireReservationsJob();
+  });
+}
 
 export default app;
