@@ -1,0 +1,16 @@
+{
+  "name": "homestay-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root QA & E2E test runner for Sistem Informasi Reservasi Homestay",
+  "scripts": {
+    "test:backend": "npm --prefix backend test",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:report": "playwright show-report",
+    "test:all": "npm run test:backend && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1"
+  }
+}
