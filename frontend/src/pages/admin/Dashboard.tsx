@@ -502,7 +502,7 @@ const Dashboard: React.FC = () => {
         <div className="flex items-center justify-between mb-4">
           <div>
             <h3 className="font-serif text-lg font-bold text-stone-900">
-              5 Reservasi Terbaru
+              Reservasi Terbaru
             </h3>
             <p className="text-xs text-stone-500">
               Pesanan aktif dan selesai terbaru (pesanan batal tampil di tab Riwayat Batal)
