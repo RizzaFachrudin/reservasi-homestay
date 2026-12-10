@@ -8,7 +8,7 @@ const roomService = new RoomService();
 
 const createRoomSchema = z.object({
   name: z.string().min(1, 'Nama kamar wajib diisi').max(100, 'Nama kamar maksimal 100 karakter'),
-  description: z.string().optional(),
+  description: z.string().optional().nullable(),
   pricePerNight: z.coerce.number().positive('Harga per malam harus lebih dari 0'),
   capacity: z.coerce.number().int().min(1, 'Kapasitas minimal 1 orang'),
   status: z.enum(['Available', 'Maintenance']).optional(),
