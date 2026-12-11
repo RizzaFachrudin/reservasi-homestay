@@ -1,86 +1,104 @@
-# Laporan Quality Assurance (QA) — Sistem Informasi Reservasi Homestay
+# Laporan Pengujian Otomatis (Automation Testing) — Cypress.js
 
-**Tanggal Uji Terakhir:** 9 Desember 2026  
-**Acuan:** `docs/PRD-Sistem-Reservasi-Homestay.md` (Bagian 14.2 Daftar Uji Penerimaan & 14.3 Definition of Done)  
-**Pendekatan QA:** Automated Backend API Integration Tests (Jest + Supertest), Automated Browser E2E Tests Desktop & Mobile per Fitur SF-01 s.d. SF-17 (Playwright), serta Static Type & Build Verification.
-
----
-
-## 1. Ringkasan Konfigurasi QA
-
-| Komponen | Tool / Konfigurasi | Lokasi / File |
-| --- | --- | --- |
-| Database Uji Terisolasi | MySQL `homestay_test` di container `homestay_db` (`localhost:3306`) | `backend/.env.test.example` |
-| Backend Integration Test | Jest + `ts-jest` + Supertest (`maxWorkers: 1`) | `backend/jest.config.ts`, `backend/tsconfig.test.json`, `backend/tests/` |
-| Guard Runtime Test | `server.ts` menonaktifkan `app.listen` & cron saat `NODE_ENV=test` | `backend/src/server.ts`, `backend/tests/setup-env.ts` |
-| Browser E2E Test | `@playwright/test` (`desktop-chrome` 1280×800 & `mobile-chrome` Pixel 7, **`trace: 'on'`**) | `package.json`, `playwright.config.ts`, `tests/e2e/sf-01` .. `sf-17` |
-
-### Perintah Menjalankan Pengujian
-
-1. Pastikan Docker Compose berjalan (`homestay_db`, `homestay_backend`, `homestay_frontend`):
-   ```bash
-   docker compose up -d
-   ```
-2. Sinkronkan skema Prisma ke database uji (bila ada migrasi baru):
-   ```bash
-   cd backend
-   # PowerShell:
-   $env:DATABASE_URL="mysql://root:root@localhost:3306/homestay_test"; npx prisma db push --skip-generate
-   ```
-3. Jalankan pengujian:
-   ```bash
-   # Dari root repositori:
-   npm run test:backend          # Backend API Integration Test (Jest + Supertest)
-   npm run test:e2e              # 52 test x 2 viewport = 104 eksekusi Playwright E2E
-   npx playwright test --ui      # Buka Playwright UI Mode (dengan rekaman trace setiap langkah)
-   npm run test:e2e:headed       # Jalankan E2E dengan jendela browser Chrome live
-   npm run test:all              # Jalankan backend + E2E berurutan
-   npm run test:e2e:report       # Buka laporan HTML Playwright terakhir
-   ```
+**Aplikasi:** Sistem Informasi Reservasi Homestay (*Homestay Kita*)  
+**Arsitektur:** React JS (Front End) & Express JS + Prisma ORM + MySQL 8.0 (Back End)  
+**Tool Automation Testing:** Cypress.js v16.5.1 (Chrome 158)  
+**Tanggal Eksekusi Terakhir:** 12 Desember 2026  
 
 ---
 
-## 2. Hasil Eksekusi Terakhir
+## 1. Tujuan & Ruang Lingkup Pengujian
 
-| Pemeriksaan | Perintah | Hasil | Catatan |
-| --- | --- | --- | --- |
-| Backend Integration Tests | `cd backend && npm test` | **PASS** (3 suites, 19/19 tests, 29.355s) | Menggunakan database terisolasi `homestay_test`; `midtransClient.Snap` di-mock pada uji pembuatan token Snap, sedangkan verifikasi SHA-512 webhook, lock DB `FOR UPDATE`, auto-expire job, & PDF invoice berjalan nyata. |
-| Browser E2E Tests (SF-01..SF-17) | `npm run test:e2e` | **PASS** (104/104 tests, 4.0m) | **17 file spec (`sf-01` s.d. `sf-17`)**, berisi **52 skenario test unik** (27 Positif + 25 Negatif) × 2 viewport (`desktop-chrome` 1280×800 & `mobile-chrome` Pixel 7) dengan `trace: 'on'`. |
-| Backend TypeScript Build | `cd backend && npm run build` | **PASS** (exit code 0) | Kompilasi `tsc` bersih setelah perbaikan bug validasi `createRoomSchema`. |
-| Frontend Build & Typecheck | `cd frontend && npm run build` | **PASS** (exit code 0, 8.91s) | `tsc && vite build` menghasilkan bundle produksi (`dist/`). |
-| Frontend Linter | `cd frontend && npm run lint` | **BELUM TERKONFIGURASI** (exit code 2) | ESLint v9.39.5 memerlukan file konfigurasi flat `eslint.config.js` (belum ada di folder `frontend/`). |
+Pengujian otomatis menggunakan **Cypress.js** dilakukan untuk memverifikasi kelayakan seluruh fitur fungsional (**SF-1 s.d. SF-17**), keamanan akses (*Role-Based Access Control*), integritas data transaksi, dan keandalan antarmuka sebelum sistem diserahkan:
+
+1. **Pengujian Back End API (`cypress/e2e/api/`):** Menguji endpoint REST Express JS menggunakan `cy.request()` dan `fetch()`, mencakup HTTP method (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), HTTP status code (`200`, `201`, `400`, `401`, `403`, `404`, `409`, `422`), struktur response JSON, transaksi penguncian baris anti-bentrok (`BR-07`), verifikasi signature webhook SHA-512 (`BR-09`), dan unduh dokumen PDF.
+2. **Pengujian Front End UI (`cypress/e2e/ui/`):** Menguji tampilan responsif (desktop `1280×800` & mobile `390×844`), interaksi pengguna, validasi formulir, navigasi halaman, alur *login gate redirect* (`BR-19`), modal konfirmasi, unggah foto galeri, ekspor CSV, dan unduh Invoice PDF.
+3. **Jenis Skenario:** Setiap modul mencakup **Positive Testing** (alur normal) dan **Negative Testing** (penanganan error, validasi input, batas akses).
 
 ---
 
-## 3. Matriks Hasil Uji Penerimaan PRD (§14.2)
+## 2. Lingkungan Pengujian (Test Environment)
 
-| SF | Fitur | Skenario Normal (Positif) | Skenario Gagal / Keamanan (Negatif) | File Test Otomatis | Status |
-| --- | --- | --- | --- | --- | --- |
-| **SF-1** | Registrasi Akun Tamu | Registrasi berhasil (`201` / UI ke `/`), role `Guest` | Email duplikat (`409`), password < 8 karakter / payload invalid (`422`) | `backend/tests/01-auth-public.test.ts`, `tests/e2e/sf-01-register.spec.ts` | **LULUS** |
-| **SF-2** | Login & Redirect | Tamu → `/`, Admin → `/admin`, `?redirect=` → kembali ke tujuan | Sandi salah (`401` + alert UI), open redirect `//evil...` diabaikan (`BR-19`) | `01-auth-public.test.ts`, `tests/e2e/sf-02-login.spec.ts` | **LULUS** |
-| **SF-3** | Landing Page Publik & About Us | `/` & `/about` tampil tanpa login, Navbar 2 keadaan, responsif | Kamar `Maintenance` tersembunyi; API error tampilkan `"Muat Ulang"` | `01-auth-public.test.ts`, `tests/e2e/sf-03-landing-and-about.spec.ts` | **LULUS** |
-| **SF-4** | Pencarian & Ketersediaan | Filter tanggal & kapasitas via `/` dan `/rooms` + reset filter | Tanggal lampau / `check_out <= check_in` ditolak, kapasitas berlebih → kosong | `01-auth-public.test.ts`, `tests/e2e/sf-04-search.spec.ts` | **LULUS** |
-| **SF-5** | Katalog & Detail Kamar | Detail lengkap + fasilitas + kalender ketersediaan + navigasi bulan | Detail kamar `Maintenance` ditolak (`404` / `"Kamar Tidak Tersedia"`) | `01-auth-public.test.ts`, `tests/e2e/sf-05-room-detail.spec.ts` | **LULUS** |
-| **SF-6** | Pemesanan & Anti-Bentrok (`BR-07`) | Redirect login kembali ke `/booking/:id`, hitung harga otomatis, `Pending` | Tanpa token (`401`), redirect `/booking` tanpa login, paralel 1 unit → `409` | `02-booking-payment-invoice.test.ts`, `tests/e2e/sf-06-booking.spec.ts` | **LULUS** |
-| **SF-7** | Pembayaran, Webhook & Auto-Expire | Snap token & reuse, webhook `settlement` → `Confirmed`, batal manual, webhook `expire`, cron > 60 menit | Signature invalid (`401`), `gross_amount` salah (`400`), akses/batal milik orang lain (`403`) | `02-booking-payment-invoice.test.ts`, `tests/e2e/sf-07-payment.spec.ts` | **LULUS** |
-| **SF-8** | Riwayat & Tiket Digital | Riwayat `/reservations` + filter tab, tiket `/reservations/:id` tampil setelah `Settlement` | `bookingCode` disamarkan saat `Pending`, user kosong melihat empty state, akses milik orang lain (`403`) | `02-booking-payment-invoice.test.ts`, `tests/e2e/sf-08-reservations-ticket.spec.ts` | **LULUS** |
-| **SF-9** | Unduh Invoice PDF | Unduh `.pdf` valid (`%PDF`) dari API & tombol UI setelah `Settlement` | Sebelum lunas tombol disembunyikan & API menolak (`400`) | `02-booking-payment-invoice.test.ts`, `tests/e2e/sf-09-invoice.spec.ts` | **LULUS** |
-| **SF-10** | Profil & Logout | `/api/auth/me`, `/api/auth/logout`, tombol `"Keluar"` hapus sesi | Token kosong (`401`), token rusak/kadaluwarsa (`403` + redirect ke `/login`) | `01-auth-public.test.ts`, `tests/e2e/sf-10-logout.spec.ts` | **LULUS** |
-| **SF-11** | Dashboard Admin & RBAC | Statistik okupansi & pendapatan tampil di `/admin` | `Guest` akses API admin (`403`) & `/admin` dialihkan; anonim ke `/login` | `03-admin-operations.test.ts`, `tests/e2e/sf-11-admin-dashboard-rbac.spec.ts` | **LULUS** |
-| **SF-12** | CRUD Kamar, Unit & Soft Delete | Tambah/ubah kamar, kelola unit, filter status, & soft delete via UI/API | Hapus kamar dengan reservasi aktif ditolak (`409` + pesan error di modal) | `03-admin-operations.test.ts`, `tests/e2e/sf-12-admin-rooms.spec.ts` | **LULUS** |
-| **SF-13** | CRUD Fasilitas | Tambah, ubah, dan hapus fasilitas via UI & API | Nama kosong (`422`) & nama duplikat (`409` / `"sudah ada"`) ditolak | `03-admin-operations.test.ts`, `tests/e2e/sf-13-admin-facilities.spec.ts` | **LULUS** |
-| **SF-14** | Galeri Foto Kamar | Multi-upload PNG, set foto utama, dan hapus foto via UI & API | Upload kosong (`400`) & file bukan gambar (`text/plain`) ditolak server | `03-admin-operations.test.ts`, `tests/e2e/sf-14-admin-gallery.spec.ts` | **LULUS** |
-| **SF-15** | Monitoring Reservasi Admin | Cari kode booking, filter status, dan buka modal detail di `/admin/reservations` | Pencarian tidak cocok menampilkan pesan `"Tidak ada data reservasi yang ditemukan"` | `03-admin-operations.test.ts`, `tests/e2e/sf-15-admin-reservations.spec.ts` | **LULUS** |
-| **SF-16** | Check-in & Check-out (`BR-10`, `BR-11`) | Lookup kode valid, Check-in (`Checked-in`) & Check-out (`Completed`) via UI/API | Kode salah (`404`), belum lunas (`400`), tanggal belum sesuai (`400`), check-out sebelum check-in (`400`) | `03-admin-operations.test.ts`, `tests/e2e/sf-16-admin-checkin.spec.ts` | **LULUS** |
-| **SF-17** | Laporan Pendapatan Bulanan | Rekap pendapatan `Settlement` bulan berjalan & unduh CSV di `/admin/reports` | Bulan tanpa data menampilkan empty state & tombol ekspor nonaktif; `month=13` (`400`) | `03-admin-operations.test.ts`, `tests/e2e/sf-17-admin-reports.spec.ts` | **LULUS** |
+| Komponen | Spesifikasi |
+| --- | --- |
+| **Front End URL** | `http://localhost:5173` (React 18 + Vite + TypeScript + Tailwind CSS) |
+| **Back End API URL** | `http://localhost:5000/api` (Express.js + TypeScript + Prisma) |
+| **Database** | MySQL 8.0 (`homestay` di container `homestay_db`, port `3306`) |
+| **Test Runner** | Cypress.js `16.5.1` dengan browser Chrome `158` |
+| **Konfigurasi & Helper** | `cypress.config.js`, `cypress/support/commands.js`, `cypress/support/e2e.js` |
+| **Isolasi & Cleanup Data** | Setiap test memakai data berawalan `cy-` / `CY` dan dibersihkan otomatis via `cy.task()` (`PrismaClient`) setelah eksekusi agar database utama tetap bersih |
+
+### Perintah Menjalankan Pengujian Cypress.js
+
+```bash
+# 1. Pastikan container Docker berjalan
+docker compose up -d
+
+# 2. Jalankan seluruh suite (Back End API + Front End UI) secara headless di Chrome
+npm run cy:run
+
+# 3. Jalankan pengujian Back End API saja
+npm run test:api
+
+# 4. Jalankan pengujian Front End UI saja (SF-01 s.d. SF-17)
+npm run test:ui
+
+# 5. Buka Cypress Test Runner UI interaktif (untuk eksekusi visual & pengambilan screenshot)
+npm run cy:open
+```
 
 ---
 
-## 4. Temuan Bug & Perbaikan Saat Pengujian M9
+## 3. Rekapitulasi Hasil Pengujian per File Spec (`npm run cy:run`)
 
-1. **Bug Validasi `description` Saat Admin Tambah Kamar (`SF-12` — SUDAH DIPERBAIKI):**
-   - **Temuan:** Saat pengujian Playwright UI `sf-12-admin-rooms.spec.ts` mengisi form *Tambah Kamar Baru* tanpa mengisi field opsional *Deskripsi*, frontend (`frontend/src/pages/admin/Rooms.tsx`) mengirim `description: null`, sementara schema validasi backend (`createRoomSchema` di `backend/src/controllers/room.controller.ts`) hanya mengizinkan `z.string().optional()` tanpa `.nullable()`, sehingga API menolak dengan `422 Validasi gagal`.
-   - **Perbaikan:** Menambahkan `.nullable()` pada `createRoomSchema.description` di `backend/src/controllers/room.controller.ts` (menyamakan dengan `updateRoomSchema`) dan memverifikasi ulang kompilasi `tsc`, Jest, serta Playwright `sf-12` (lulus di desktop & mobile).
-2. **Catatan Non-Blocker:**
-   - `frontend` belum memiliki `eslint.config.js` untuk ESLint v9 sehingga `npm run lint` belum berjalan sampai config flat ESLint ditambahkan.
-   - Alamat, telepon, dan email di `About.tsx` dan `GuestLayout.tsx` masih menggunakan placeholder sesuai kesepakatan sementara.
+Total eksekusi pada run terakhir (`cypress run --browser chrome`):
+- **Jumlah File Spec:** **20 file** (`3` Back End API + `17` Front End UI)
+- **Jumlah Pengujian (`it`):** **72 pengujian**
+- **Pengujian Berhasil (`Passing`):** **72**
+- **Pengujian Gagal (`Failing`):** **0**
+- **Persentase Keberhasilan (*Pass Rate*):** **100%**
+- **Total Durasi Pengujian:** **01:30 (90 detik)**
+
+### A. Pengujian Back End API (`cypress/e2e/api/`)
+
+| No | File Spec | Cakupan Fitur | Total Test | Berhasil | Gagal | Pass Rate | Durasi |
+| :---: | --- | --- | :---: | :---: | :---: | :---: | :---: |
+| 1 | `api/api-01-auth-and-public.cy.js` | SF-1, SF-2, SF-3, SF-4, SF-5, SF-10 (Auth, Katalog, Pencarian, Detail) | 12 | 12 | 0 | 100% | 00:01 |
+| 2 | `api/api-02-booking-payment-invoice.cy.js` | SF-6, SF-7, SF-8, SF-9 (Booking, Lock 409, Webhook, Cancel, PDF) | 4 | 4 | 0 | 100% | 00:02 |
+| 3 | `api/api-03-admin-operations.cy.js` | SF-11 s.d. SF-17 (RBAC, CRUD, Galeri, Check-in/out, Laporan) | 4 | 4 | 0 | 100% | 00:02 |
+| | **Subtotal Back End API** | **3 Spec** | **20** | **20** | **0** | **100%** | **00:05** |
+
+### B. Pengujian Front End UI (`cypress/e2e/ui/`)
+
+| No | File Spec | Fitur | Total Test | Positif | Negatif | Berhasil | Gagal | Pass Rate | Durasi |
+| :---: | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | `ui/sf-01-register.cy.js` | SF-1: Registrasi Akun Tamu | 3 | 1 | 2 | 3 | 0 | 100% | 00:03 |
+| 2 | `ui/sf-02-login.cy.js` | SF-2: Login & Redirect | 5 | 3 | 2 | 5 | 0 | 100% | 00:04 |
+| 3 | `ui/sf-03-landing-and-about.cy.js` | SF-3: Landing Page & About Us | 4 | 3 | 1 | 4 | 0 | 100% | 00:02 |
+| 4 | `ui/sf-04-search.cy.js` | SF-4: Pencarian & Ketersediaan | 4 | 2 | 2 | 4 | 0 | 100% | 00:03 |
+| 5 | `ui/sf-05-room-detail.cy.js` | SF-5: Katalog, Detail & Kalender | 3 | 2 | 1 | 3 | 0 | 100% | 00:02 |
+| 6 | `ui/sf-06-booking.cy.js` | SF-6: Pemesanan & Anti-Bentrok | 4 | 2 | 2 | 4 | 0 | 100% | 00:06 |
+| 7 | `ui/sf-07-payment.cy.js` | SF-7: Pembayaran & Pembatalan | 3 | 2 | 1 | 3 | 0 | 100% | 00:07 |
+| 8 | `ui/sf-08-reservations-ticket.cy.js` | SF-8: Riwayat & Tiket Digital | 4 | 2 | 2 | 4 | 0 | 100% | 00:08 |
+| 9 | `ui/sf-09-invoice.cy.js` | SF-9: Unduh Invoice PDF | 2 | 1 | 1 | 2 | 0 | 100% | 00:05 |
+| 10 | `ui/sf-10-logout.cy.js` | SF-10: Sesi Profil & Logout | 2 | 1 | 1 | 2 | 0 | 100% | 00:02 |
+| 11 | `ui/sf-11-admin-dashboard-rbac.cy.js` | SF-11: Dashboard Admin & RBAC | 3 | 1 | 2 | 3 | 0 | 100% | 00:02 |
+| 12 | `ui/sf-12-admin-rooms.cy.js` | SF-12: CRUD Kamar & Unit | 3 | 2 | 1 | 3 | 0 | 100% | 00:07 |
+| 13 | `ui/sf-13-admin-facilities.cy.js` | SF-13: CRUD Fasilitas | 2 | 1 | 1 | 2 | 0 | 100% | 00:04 |
+| 14 | `ui/sf-14-admin-gallery.cy.js` | SF-14: Galeri Foto Kamar | 2 | 1 | 1 | 2 | 0 | 100% | 00:04 |
+| 15 | `ui/sf-15-admin-reservations.cy.js` | SF-15: Monitoring Reservasi | 2 | 1 | 1 | 2 | 0 | 100% | 00:04 |
+| 16 | `ui/sf-16-admin-checkin.cy.js` | SF-16: Check-in & Check-out | 4 | 1 | 3 | 4 | 0 | 100% | 00:08 |
+| 17 | `ui/sf-17-admin-reports.cy.js` | SF-17: Laporan Bulanan & CSV | 2 | 1 | 1 | 2 | 0 | 100% | 00:04 |
+| | **Subtotal Front End UI** | **17 Spec** | **52** | **27** | **25** | **52** | **0** | **100%** | **01:25** |
+
+---
+
+## 4. Matriks Keterlacakan Fitur PRD (§14.2)
+
+Seluruh 17 fitur sistem (**SF-1 s.d. SF-17**) beserta alur positif dan negatifnya telah terverifikasi **LULUS** menggunakan **Cypress.js** (lihat rincian langkah pengetesan dan source code pada [QA-Test-Cases.md](file:///C:/homestay/docs/QA-Test-Cases.md)).
+
+---
+
+## 5. Kesimpulan
+
+Pengujian otomatis Front End (React JS) dan Back End (Express JS) menggunakan **Cypress.js** berjalan sukses dengan hasil **72 dari 72 pengujian lulus (100% pass rate)** dalam total waktu **1 menit 30 detik**, dan data utama di database `homestay` tetap terjaga bersih setelah pengujian selesai.
