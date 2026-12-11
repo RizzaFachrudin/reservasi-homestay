@@ -2,15 +2,16 @@
   "name": "homestay-qa",
   "private": true,
   "version": "1.0.0",
-  "description": "Root QA & E2E test runner for Sistem Informasi Reservasi Homestay",
+  "description": "Cypress.js Front End (UI) & Back End (API) Automation Testing for Sistem Informasi Reservasi Homestay",
   "scripts": {
-    "test:backend": "npm --prefix backend test",
-    "test:e2e": "playwright test",
-    "test:e2e:headed": "playwright test --headed",
-    "test:e2e:report": "playwright show-report",
-    "test:all": "npm run test:backend && npm run test:e2e"
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser chrome",
+    "test:api": "cypress run --browser chrome --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "test:ui": "cypress run --browser chrome --spec \"cypress/e2e/ui/**/*.cy.js\"",
+    "test:e2e": "cypress run --browser chrome",
+    "test:backend": "npm --prefix backend test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.49.1"
+    "cypress": "^16.5.1"
   }
 }

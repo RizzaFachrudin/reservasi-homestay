@@ -38,11 +38,11 @@ Thumbs.db
 uploads/
 *.upload
 
-# Test coverage & E2E artifacts
+# Test coverage & Cypress artifacts
 coverage/
-playwright-report/
-test-results/
-blob-report/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
 
 # Docker
 docker-compose.override.yml
