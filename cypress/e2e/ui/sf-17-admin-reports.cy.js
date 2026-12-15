@@ -30,14 +30,33 @@ describe('UI SF-17: Laporan Pendapatan Bulanan (Admin)', () => {
             checkOutDate: getWibDateStr(1),
           }).then((booking) => {
             cleanupResId = booking.id;
-            cy.apiSettleBookingViaWebhook(adminToken, booking.id, booking.totalPrice).then(() => {
+            cy.apiSettleBookingViaWebhook(adminToken, booking.id, booking.totalPrice).then((bookingCode) => {
               cy.uiLogin('admin@homestay.com', 'admin123');
               cy.location('pathname').should('eq', '/admin');
               cy.visit('/admin/reports');
 
               cy.contains('button', /Cetak \/ Simpan PDF/i).should('be.enabled');
-              cy.contains('button', /Ekspor CSV/i).should('be.enabled').click();
-              cy.task('verifyDownloadedExtension', '.csv').should('be.a', 'string');
+              cy.get('select').then(($selects) => {
+                const month = String($selects.eq(0).val()).padStart(2, '0');
+                const year = String($selects.eq(1).val());
+                const filename = `Laporan-Homestay-Kita-${year}-${month}.csv`;
+                const downloadPath = `${Cypress.config('downloadsFolder')}/${filename}`;
+
+                cy.contains('button', /Ekspor CSV/i).should('be.enabled').click();
+
+                // Retry reading the actual download until the browser finishes writing it.
+                cy.readFile(downloadPath, 'utf8', { timeout: 15000 }).should((csv) => {
+                  expect(csv).to.include('Laporan Pendapatan Bulanan Homestay Kita');
+                  expect(csv).to.include('REKAP PER TIPE KAMAR');
+                  expect(csv).to.include('RINCIAN TRANSAKSI SETTLEMENT');
+
+                  const transaction = csv.split(/\r?\n/)
+                    .find((line) => line.startsWith(`${bookingCode},`));
+                  expect(transaction, 'transaksi pengujian di CSV').to.be.a('string');
+                  expect(transaction).to.include(room.name);
+                  expect(transaction).to.match(/,Settlement,550000$/);
+                });
+              });
             });
           });
         });

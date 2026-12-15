@@ -1,0 +1,2531 @@
+{
+  "browserName": "chrome",
+  "browserPath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "browserVersion": "158.0.8127.109",
+  "config": {
+    "baseUrl": "http://localhost:5173",
+    "specPattern": "cypress/e2e/**/*.cy.js",
+    "supportFile": "C:\\homestay\\cypress\\support\\report.js",
+    "viewportWidth": 1280,
+    "viewportHeight": 800,
+    "defaultCommandTimeout": 8000,
+    "requestTimeout": 10000,
+    "video": false,
+    "screenshotOnRunFailure": true,
+    "expose": {
+      "apiUrl": "http://localhost:5000/api",
+      "healthUrl": "http://localhost:5000/health"
+    },
+    "projectRoot": "C:\\homestay",
+    "projectName": "homestay",
+    "configFile": "cypress.config.js",
+    "isTextTerminal": true,
+    "screenshotsFolder": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots",
+    "trashAssetsBeforeRuns": false,
+    "animationDistanceThreshold": 5,
+    "arch": "x64",
+    "blockHosts": null,
+    "chromeWebSecurity": true,
+    "clientCertificates": [],
+    "defaultBrowser": null,
+    "downloadsFolder": "C:\\homestay\\cypress\\downloads",
+    "env": {},
+    "experimentalCspAllowList": false,
+    "experimentalInteractiveRunEvents": false,
+    "experimentalRunAllSpecs": false,
+    "experimentalModifyObstructiveThirdPartyCode": false,
+    "injectDocumentDomain": false,
+    "experimentalOriginDependencies": false,
+    "experimentalSingleTabRunMode": false,
+    "experimentalWebKitSupport": false,
+    "visibilityStrategy": "modern",
+    "fileServerFolder": "C:\\homestay",
+    "fixturesFolder": "C:\\homestay\\cypress\\fixtures",
+    "forceHttp1": false,
+    "excludeSpecPattern": "*.hot-update.js",
+    "includeShadowDom": false,
+    "justInTimeCompile": true,
+    "keystrokeDelay": null,
+    "manageBrowserMemory": true,
+    "modifyObstructiveCode": true,
+    "numTestsKeptInMemory": 0,
+    "platform": "win32",
+    "pageLoadTimeout": 60000,
+    "port": 49165,
+    "projectId": null,
+    "redirectionLimit": 20,
+    "removeSRIAttributes": false,
+    "reporter": "spec",
+    "reporterOptions": null,
+    "resolvedNodePath": "C:\\Program Files\\nodejs\\node.exe",
+    "resolvedNodeVersion": "24.15.0",
+    "responseTimeout": 30000,
+    "retries": {
+      "runMode": 0,
+      "openMode": 0
+    },
+    "slowTestThreshold": 10000,
+    "scrollBehavior": "top",
+    "taskTimeout": 60000,
+    "testIsolation": true,
+    "trustedCertificates": [],
+    "userAgent": null,
+    "videoCompression": false,
+    "videosFolder": "C:\\homestay\\cypress\\videos",
+    "waitForAnimations": true,
+    "watchForFileChanges": false,
+    "browsers": [
+      {
+        "channel": "stable",
+        "displayName": "Chrome",
+        "family": "chromium",
+        "majorVersion": "158",
+        "name": "chrome",
+        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "version": "158.0.8127.109"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Edge",
+        "family": "chromium",
+        "majorVersion": "159",
+        "name": "edge",
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "version": "159.0.4402.55"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Electron",
+        "family": "chromium",
+        "majorVersion": 150,
+        "name": "electron",
+        "path": "",
+        "version": "150.0.7871.250"
+      }
+    ],
+    "cypressBinaryRoot": "C:\\Users\\lo\\AppData\\Local\\Cypress\\Cache\\16.5.1\\Cypress\\resources\\app",
+    "hosts": null,
+    "isInteractive": false,
+    "version": "16.5.1",
+    "testingType": "e2e",
+    "browser": null,
+    "cypressInternalEnv": "production"
+  },
+  "cypressVersion": "16.5.1",
+  "endedTestsAt": "2026-12-15T04:35:04.900Z",
+  "osName": "win32",
+  "osVersion": "Microsoft Windows 10 Pro - 10.0.19045",
+  "runs": [
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 4,
+        "tests": 12,
+        "passes": 12,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:05.346Z",
+        "end": "2026-12-15T04:32:12.243Z",
+        "duration": 6897
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_GET_health_mengembalikan_status_ok_200_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_GET_health_mengembalikan_status_ok_200_.png",
+          "takenAt": "2026-12-15T04:32:05.517Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_POST_api_auth_register_membuat_akun_Guest_baru_201_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_POST_api_auth_register_membuat_akun_Guest_baru_201_.png",
+          "takenAt": "2026-12-15T04:32:06.792Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_POST_api_auth_register_menolak_email_duplikat_409_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Negatif_POST_api_auth_register_menolak_email_duplikat_409_.png",
+          "takenAt": "2026-12-15T04:32:07.396Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_POST_api_auth_register_menolak_payload_tidak_valid_422_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Negatif_POST_api_auth_register_menolak_payload_tidak_valid_422_.png",
+          "takenAt": "2026-12-15T04:32:07.799Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_POST_api_auth_login_berhasil_untuk_Guest_dan_Admin_200_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_POST_api_auth_login_berhasil_untuk_Guest_dan_Admin_200_.png",
+          "takenAt": "2026-12-15T04:32:08.373Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_POST_api_auth_login_menolak_password_salah_401_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Negatif_POST_api_auth_login_menolak_password_salah_401_.png",
+          "takenAt": "2026-12-15T04:32:08.771Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_GET_api_auth_me_dan_POST_api_auth_logout_berhasil_dengan_token_valid_200_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_GET_api_auth_me_dan_POST_api_auth_logout_berhasil_dengan_token_valid_200_.png",
+          "takenAt": "2026-12-15T04:32:09.162Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_GET_api_auth_me_menolak_akses_tanpa_token_401_dan_token_rusak_403_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Negatif_GET_api_auth_me_menolak_akses_tanpa_token_401_dan_token_rusak_403_.png",
+          "takenAt": "2026-12-15T04:32:09.518Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_GET_api_rooms_featured_true_dan_api_facilities_terbuka_tanpa_login_serta_menyembunyikan_kamar_Maintenance",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_Negatif_GET_api_rooms_featured_true_dan_api_facilities_terbuka_tanpa_login_serta_menyembunyikan_kamar_Maintenance.png",
+          "takenAt": "2026-12-15T04:32:09.995Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_GET_api_rooms_available_memfilter_berdasarkan_tanggal_dan_kapasitas_tamu_200_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_GET_api_rooms_available_memfilter_berdasarkan_tanggal_dan_kapasitas_tamu_200_.png",
+          "takenAt": "2026-12-15T04:32:10.351Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_GET_api_rooms_available_menolak_tanggal_lampau_dan_check_out_check_in_400_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Negatif_GET_api_rooms_available_menolak_tanggal_lampau_dan_check_out_check_in_400_.png",
+          "takenAt": "2026-12-15T04:32:10.766Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_GET_api_rooms_id_availability_mengembalikan_200_untuk_kamar_Available_dan_404_untuk_Maintenance",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\PASS--_Positif_Negatif_GET_api_rooms_id_availability_mengembalikan_200_untuk_kamar_Available_dan_404_untuk_Maintenance.png",
+          "takenAt": "2026-12-15T04:32:11.372Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-01-auth-and-public.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:11.951Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/api/api-01-auth-and-public.cy.js",
+        "fileExtension": ".js",
+        "fileName": "api-01-auth-and-public",
+        "name": "api-01-auth-and-public.cy.js",
+        "relative": "cypress\\e2e\\api\\api-01-auth-and-public.cy.js"
+      },
+      "stats": {
+        "duration": 6900,
+        "endedAt": "2026-12-15T04:32:12.238Z",
+        "failures": 0,
+        "passes": 12,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:05.338Z",
+        "suites": 4,
+        "tests": 12
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1303,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "[Positif] GET /health mengembalikan status ok (200)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 649,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-01: Registrasi Akun Tamu (API)",
+            "[Positif] POST /api/auth/register membuat akun Guest baru (201)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 406,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-01: Registrasi Akun Tamu (API)",
+            "[Negatif] POST /api/auth/register menolak email duplikat (409)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 361,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-01: Registrasi Akun Tamu (API)",
+            "[Negatif] POST /api/auth/register menolak payload tidak valid (422)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 524,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-02 & SF-10: Login, /me & Logout (API)",
+            "[Positif] POST /api/auth/login berhasil untuk Guest dan Admin (200)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 359,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-02 & SF-10: Login, /me & Logout (API)",
+            "[Negatif] POST /api/auth/login menolak password salah (401)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 409,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-02 & SF-10: Login, /me & Logout (API)",
+            "[Positif] GET /api/auth/me dan POST /api/auth/logout berhasil dengan token valid (200)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 349,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-02 & SF-10: Login, /me & Logout (API)",
+            "[Negatif] GET /api/auth/me menolak akses tanpa token (401) dan token rusak (403)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 482,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-03, SF-04, SF-05: Katalog, Pencarian & Detail Kamar Publik (API)",
+            "[Positif & Negatif] GET /api/rooms?featured=true dan /api/facilities terbuka tanpa login serta menyembunyikan kamar Maintenance"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 408,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-03, SF-04, SF-05: Katalog, Pencarian & Detail Kamar Publik (API)",
+            "[Positif] GET /api/rooms/available memfilter berdasarkan tanggal dan kapasitas tamu (200)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 358,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-03, SF-04, SF-05: Katalog, Pencarian & Detail Kamar Publik (API)",
+            "[Negatif] GET /api/rooms/available menolak tanggal lampau dan check_out <= check_in (400)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1150,
+          "state": "passed",
+          "title": [
+            "API SF-01..SF-05 & SF-10: Auth & Public Endpoints",
+            "SF-03, SF-04, SF-05: Katalog, Pencarian & Detail Kamar Publik (API)",
+            "[Positif & Negatif] GET /api/rooms/:id & /availability mengembalikan 200 untuk kamar Available dan 404 untuk Maintenance"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:14.072Z",
+        "end": "2026-12-15T04:32:18.346Z",
+        "duration": 4274
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_POST_api_reservations_menolak_request_tanpa_token_login_401_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-02-booking-payment-invoice.cy.js\\PASS--_Negatif_POST_api_reservations_menolak_request_tanpa_token_login_401_.png",
+          "takenAt": "2026-12-15T04:32:14.219Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_Anti-bentrok_BR-07_2_request_booking_paralel_untuk_1_unit_tersisa_-_1_sukses_201_1_ditolak_409_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-02-booking-payment-invoice.cy.js\\PASS--_Negatif_Anti-bentrok_BR-07_2_request_booking_paralel_untuk_1_unit_tersisa_-_1_sukses_201_1_ditolak_409_.png",
+          "takenAt": "2026-12-15T04:32:15.175Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_Alur_lengkap_Booking_-_Masking_bookingCode_-_Webhook_invalid_401_mismatch_400_settlement_200_-_Detail_Me_403_lain_-_Invoice_PDF_400_sebelum_bay",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-02-booking-payment-invoice.cy.js\\PASS--_Positif_Negatif_Alur_lengkap_Booking_-_Masking_bookingCode_-_Webhook_invalid_401_mismatch_400_settlement_200_-_Detail_Me_403_lain_-_Invoice_PDF_400_sebelum_bay.png",
+          "takenAt": "2026-12-15T04:32:16.104Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_Pembatalan_manual_webhook_expire_melepas_unit_kamar_serta_menolak_pembatalan_oleh_pengguna_lain_403_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-02-booking-payment-invoice.cy.js\\PASS--_Positif_Negatif_Pembatalan_manual_webhook_expire_melepas_unit_kamar_serta_menolak_pembatalan_oleh_pengguna_lain_403_.png",
+          "takenAt": "2026-12-15T04:32:17.239Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-02-booking-payment-invoice.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:18.016Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/api/api-02-booking-payment-invoice.cy.js",
+        "fileExtension": ".js",
+        "fileName": "api-02-booking-payment-invoice",
+        "name": "api-02-booking-payment-invoice.cy.js",
+        "relative": "cypress\\e2e\\api\\api-02-booking-payment-invoice.cy.js"
+      },
+      "stats": {
+        "duration": 4280,
+        "endedAt": "2026-12-15T04:32:18.340Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:14.060Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 529,
+          "state": "passed",
+          "title": [
+            "API SF-06..SF-09: Booking, Concurrency Lock, Webhook, Cancel & PDF Invoice",
+            "[Negatif] POST /api/reservations menolak request tanpa token login (401)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 836,
+          "state": "passed",
+          "title": [
+            "API SF-06..SF-09: Booking, Concurrency Lock, Webhook, Cancel & PDF Invoice",
+            "[Negatif] Anti-bentrok (BR-07): 2 request booking paralel untuk 1 unit tersisa -> 1 sukses (201) & 1 ditolak (409)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1041,
+          "state": "passed",
+          "title": [
+            "API SF-06..SF-09: Booking, Concurrency Lock, Webhook, Cancel & PDF Invoice",
+            "[Positif & Negatif] Alur lengkap Booking -> Masking bookingCode -> Webhook (invalid 401, mismatch 400, settlement 200) -> Detail/Me (403 lain) -> Invoice PDF (400 sebelum bayar, 200 sesudah)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1833,
+          "state": "passed",
+          "title": [
+            "API SF-06..SF-09: Booking, Concurrency Lock, Webhook, Cancel & PDF Invoice",
+            "[Positif & Negatif] Pembatalan manual & webhook expire melepas unit kamar, serta menolak pembatalan oleh pengguna lain (403)"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:20.173Z",
+        "end": "2026-12-15T04:32:23.911Z",
+        "duration": 3738
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_Guest_ditolak_mengakses_seluruh_endpoint_api_admin_403_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-03-admin-operations.cy.js\\PASS--_Negatif_Guest_ditolak_mengakses_seluruh_endpoint_api_admin_403_.png",
+          "takenAt": "2026-12-15T04:32:20.508Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_SF-13_CRUD_Fasilitas_201_200_serta_penolakan_nama_kosong_422_duplikat_409_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-03-admin-operations.cy.js\\PASS--_Positif_Negatif_SF-13_CRUD_Fasilitas_201_200_serta_penolakan_nama_kosong_422_duplikat_409_.png",
+          "takenAt": "2026-12-15T04:32:21.106Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_SF-12_SF-14_CRUD_Kamar_Unit_Upload_Galeri_201_200_400_Blok_Hapus_Aktif_409_Soft_Delete_200_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-03-admin-operations.cy.js\\PASS--_Positif_Negatif_SF-12_SF-14_CRUD_Kamar_Unit_Upload_Galeri_201_200_400_Blok_Hapus_Aktif_409_Soft_Delete_200_.png",
+          "takenAt": "2026-12-15T04:32:22.017Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_Negatif_SF-11_SF-15_SF-16_SF-17_Check-in_Check-out_BR-10_11_Monitoring_Dashboard_Laporan_Bulanan",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-03-admin-operations.cy.js\\PASS--_Positif_Negatif_SF-11_SF-15_SF-16_SF-17_Check-in_Check-out_BR-10_11_Monitoring_Dashboard_Laporan_Bulanan.png",
+          "takenAt": "2026-12-15T04:32:23.206Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\api\\api-03-admin-operations.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:23.688Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/api/api-03-admin-operations.cy.js",
+        "fileExtension": ".js",
+        "fileName": "api-03-admin-operations",
+        "name": "api-03-admin-operations.cy.js",
+        "relative": "cypress\\e2e\\api\\api-03-admin-operations.cy.js"
+      },
+      "stats": {
+        "duration": 3763,
+        "endedAt": "2026-12-15T04:32:23.910Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:20.147Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 716,
+          "state": "passed",
+          "title": [
+            "API SF-11..SF-17: Admin RBAC, CRUD, Gallery, Check-in/out & Reports",
+            "[Negatif] Guest ditolak mengakses seluruh endpoint /api/admin/* (403)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 489,
+          "state": "passed",
+          "title": [
+            "API SF-11..SF-17: Admin RBAC, CRUD, Gallery, Check-in/out & Reports",
+            "[Positif & Negatif] SF-13: CRUD Fasilitas (201, 200) serta penolakan nama kosong (422) & duplikat (409)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 898,
+          "state": "passed",
+          "title": [
+            "API SF-11..SF-17: Admin RBAC, CRUD, Gallery, Check-in/out & Reports",
+            "[Positif & Negatif] SF-12 & SF-14: CRUD Kamar, Unit, Upload Galeri (201/200/400), Blok Hapus Aktif (409) & Soft Delete (200)"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1629,
+          "state": "passed",
+          "title": [
+            "API SF-11..SF-17: Admin RBAC, CRUD, Gallery, Check-in/out & Reports",
+            "[Positif & Negatif] SF-11, SF-15, SF-16, SF-17: Check-in/Check-out (BR-10/11), Monitoring, Dashboard & Laporan Bulanan"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 3,
+        "passes": 3,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:25.660Z",
+        "end": "2026-12-15T04:32:33.540Z",
+        "duration": 7880
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_registrasi_akun_tamu_baru_berhasil_lalu_diarahkan_ke_beranda",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-01-register.cy.js\\PASS--_Positif_registrasi_akun_tamu_baru_berhasil_lalu_diarahkan_ke_beranda.png",
+          "takenAt": "2026-12-15T04:32:28.304Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_registrasi_dengan_email_duplikat_ditolak",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-01-register.cy.js\\PASS--_Negatif_registrasi_dengan_email_duplikat_ditolak.png",
+          "takenAt": "2026-12-15T04:32:31.430Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_registrasi_dengan_password_kurang_dari_8_karakter_ditolak",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-01-register.cy.js\\PASS--_Negatif_registrasi_dengan_password_kurang_dari_8_karakter_ditolak.png",
+          "takenAt": "2026-12-15T04:32:32.985Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-01-register.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:33.287Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-01-register.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-01-register",
+        "name": "sf-01-register.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-01-register.cy.js"
+      },
+      "stats": {
+        "duration": 7887,
+        "endedAt": "2026-12-15T04:32:33.537Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:25.650Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4163,
+          "state": "passed",
+          "title": [
+            "UI SF-01: Registrasi Akun Tamu",
+            "[Positif] registrasi akun tamu baru berhasil lalu diarahkan ke beranda"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1893,
+          "state": "passed",
+          "title": [
+            "UI SF-01: Registrasi Akun Tamu",
+            "[Negatif] registrasi dengan email duplikat ditolak"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1790,
+          "state": "passed",
+          "title": [
+            "UI SF-01: Registrasi Akun Tamu",
+            "[Negatif] registrasi dengan password kurang dari 8 karakter ditolak"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 5,
+        "passes": 5,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:35.112Z",
+        "end": "2026-12-15T04:32:44.100Z",
+        "duration": 8988
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_login_sebagai_Tamu_mengarahkan_ke_landing_page",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\PASS--_Positif_login_sebagai_Tamu_mengarahkan_ke_landing_page.png",
+          "takenAt": "2026-12-15T04:32:37.056Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_login_sebagai_Admin_mengarahkan_ke_Dashboard_Admin",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\PASS--_Positif_login_sebagai_Admin_mengarahkan_ke_Dashboard_Admin.png",
+          "takenAt": "2026-12-15T04:32:38.979Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_login_dengan_parameter_redirect_mengarahkan_kembali_ke_halaman_tujuan",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\PASS--_Positif_login_dengan_parameter_redirect_mengarahkan_kembali_ke_halaman_tujuan.png",
+          "takenAt": "2026-12-15T04:32:40.439Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_login_dengan_password_salah_menampilkan_pesan_error",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\PASS--_Negatif_login_dengan_password_salah_menampilkan_pesan_error.png",
+          "takenAt": "2026-12-15T04:32:42.086Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_open_redirect_eksternal_tidak_valid_diabaikan_demi_keamanan_BR-19_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\PASS--_Negatif_open_redirect_eksternal_tidak_valid_diabaikan_demi_keamanan_BR-19_.png",
+          "takenAt": "2026-12-15T04:32:43.174Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-02-login.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:43.641Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-02-login.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-02-login",
+        "name": "sf-02-login.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-02-login.cy.js"
+      },
+      "stats": {
+        "duration": 9011,
+        "endedAt": "2026-12-15T04:32:44.096Z",
+        "failures": 0,
+        "passes": 5,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:35.085Z",
+        "suites": 1,
+        "tests": 5
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2644,
+          "state": "passed",
+          "title": [
+            "UI SF-02: Login (Tamu & Admin) dan Redirect",
+            "[Positif] login sebagai Tamu mengarahkan ke landing page"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1619,
+          "state": "passed",
+          "title": [
+            "UI SF-02: Login (Tamu & Admin) dan Redirect",
+            "[Positif] login sebagai Admin mengarahkan ke Dashboard Admin"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1717,
+          "state": "passed",
+          "title": [
+            "UI SF-02: Login (Tamu & Admin) dan Redirect",
+            "[Positif] login dengan parameter redirect mengarahkan kembali ke halaman tujuan"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1206,
+          "state": "passed",
+          "title": [
+            "UI SF-02: Login (Tamu & Admin) dan Redirect",
+            "[Negatif] login dengan password salah menampilkan pesan error"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1752,
+          "state": "passed",
+          "title": [
+            "UI SF-02: Login (Tamu & Admin) dan Redirect",
+            "[Negatif] open redirect eksternal tidak valid diabaikan demi keamanan (BR-19)"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:45.856Z",
+        "end": "2026-12-15T04:32:52.769Z",
+        "duration": 6913
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_landing_page_publik_tampil_lengkap_tanpa_login_dan_responsif_di_desktop_mobile",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-03-landing-and-about.cy.js\\PASS--_Positif_landing_page_publik_tampil_lengkap_tanpa_login_dan_responsif_di_desktop_mobile.png",
+          "takenAt": "2026-12-15T04:32:47.216Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_navigasi_ke_halaman_Tentang_Kami_about_menampilkan_info_kebijakan_menginap",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-03-landing-and-about.cy.js\\PASS--_Positif_navigasi_ke_halaman_Tentang_Kami_about_menampilkan_info_kebijakan_menginap.png",
+          "takenAt": "2026-12-15T04:32:48.633Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_navbar_menyesuaikan_status_belum_login_dan_sudah_login",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-03-landing-and-about.cy.js\\PASS--_Positif_navbar_menyesuaikan_status_belum_login_dan_sudah_login.png",
+          "takenAt": "2026-12-15T04:32:50.786Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_menampilkan_pesan_gagal_muat_tombol_Muat_Ulang_saat_API_gagal_lalu_pulih",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-03-landing-and-about.cy.js\\PASS--_Negatif_menampilkan_pesan_gagal_muat_tombol_Muat_Ulang_saat_API_gagal_lalu_pulih.png",
+          "takenAt": "2026-12-15T04:32:51.904Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-03-landing-and-about.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:52.343Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-03-landing-and-about.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-03-landing-and-about",
+        "name": "sf-03-landing-and-about.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-03-landing-and-about.cy.js"
+      },
+      "stats": {
+        "duration": 6915,
+        "endedAt": "2026-12-15T04:32:52.766Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:45.851Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1852,
+          "state": "passed",
+          "title": [
+            "UI SF-03: Landing Page Publik, Navbar, Mobile & About Us",
+            "[Positif] landing page publik tampil lengkap tanpa login dan responsif di desktop & mobile"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1648,
+          "state": "passed",
+          "title": [
+            "UI SF-03: Landing Page Publik, Navbar, Mobile & About Us",
+            "[Positif] navigasi ke halaman Tentang Kami (/about) menampilkan info & kebijakan menginap"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1822,
+          "state": "passed",
+          "title": [
+            "UI SF-03: Landing Page Publik, Navbar, Mobile & About Us",
+            "[Positif] navbar menyesuaikan status belum login dan sudah login"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1551,
+          "state": "passed",
+          "title": [
+            "UI SF-03: Landing Page Publik, Navbar, Mobile & About Us",
+            "[Negatif] menampilkan pesan gagal muat & tombol Muat Ulang saat API gagal lalu pulih"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:32:54.574Z",
+        "end": "2026-12-15T04:32:59.634Z",
+        "duration": 5060
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_mencari_kamar_tersedia_dari_form_landing_page_tanpa_login",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-04-search.cy.js\\PASS--_Positif_mencari_kamar_tersedia_dari_form_landing_page_tanpa_login.png",
+          "takenAt": "2026-12-15T04:32:56.243Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_mencari_dan_mereset_filter_tanggal_pada_halaman_rooms",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-04-search.cy.js\\PASS--_Positif_mencari_dan_mereset_filter_tanggal_pada_halaman_rooms.png",
+          "takenAt": "2026-12-15T04:32:57.810Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_pencarian_ditolak_jika_tanggal_check-out_tidak_setelah_check-in",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-04-search.cy.js\\PASS--_Negatif_pencarian_ditolak_jika_tanggal_check-out_tidak_setelah_check-in.png",
+          "takenAt": "2026-12-15T04:32:58.405Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_pencarian_dengan_kapasitas_tamu_melebihi_semua_kamar_menampilkan_kamar_tidak_tersedia",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-04-search.cy.js\\PASS--_Negatif_pencarian_dengan_kapasitas_tamu_melebihi_semua_kamar_menampilkan_kamar_tidak_tersedia.png",
+          "takenAt": "2026-12-15T04:32:59.035Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-04-search.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:32:59.330Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-04-search.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-04-search",
+        "name": "sf-04-search.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-04-search.cy.js"
+      },
+      "stats": {
+        "duration": 5065,
+        "endedAt": "2026-12-15T04:32:59.633Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:32:54.568Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2037,
+          "state": "passed",
+          "title": [
+            "UI SF-04: Pencarian & Ketersediaan Kamar (Publik)",
+            "[Positif] mencari kamar tersedia dari form landing page tanpa login"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1486,
+          "state": "passed",
+          "title": [
+            "UI SF-04: Pencarian & Ketersediaan Kamar (Publik)",
+            "[Positif] mencari dan mereset filter tanggal pada halaman /rooms"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 558,
+          "state": "passed",
+          "title": [
+            "UI SF-04: Pencarian & Ketersediaan Kamar (Publik)",
+            "[Negatif] pencarian ditolak jika tanggal check-out tidak setelah check-in"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 949,
+          "state": "passed",
+          "title": [
+            "UI SF-04: Pencarian & Ketersediaan Kamar (Publik)",
+            "[Negatif] pencarian dengan kapasitas tamu melebihi semua kamar menampilkan kamar tidak tersedia"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 3,
+        "passes": 3,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:01.126Z",
+        "end": "2026-12-15T04:33:05.690Z",
+        "duration": 4564
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_membuka_detail_kamar_menampilkan_info_fasilitas_dan_tombol_pesan",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-05-room-detail.cy.js\\PASS--_Positif_membuka_detail_kamar_menampilkan_info_fasilitas_dan_tombol_pesan.png",
+          "takenAt": "2026-12-15T04:33:02.524Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_navigasi_bulan_pada_kalender_ketersediaan_di_detail_kamar",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-05-room-detail.cy.js\\PASS--_Positif_navigasi_bulan_pada_kalender_ketersediaan_di_detail_kamar.png",
+          "takenAt": "2026-12-15T04:33:03.708Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_membuka_detail_kamar_berstatus_Maintenance_menampilkan_pesan_tidak_tersedia",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-05-room-detail.cy.js\\PASS--_Negatif_membuka_detail_kamar_berstatus_Maintenance_menampilkan_pesan_tidak_tersedia.png",
+          "takenAt": "2026-12-15T04:33:05.084Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-05-room-detail.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:05.368Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-05-room-detail.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-05-room-detail",
+        "name": "sf-05-room-detail.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-05-room-detail.cy.js"
+      },
+      "stats": {
+        "duration": 4565,
+        "endedAt": "2026-12-15T04:33:05.687Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:01.122Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1826,
+          "state": "passed",
+          "title": [
+            "UI SF-05: Katalog, Detail Kamar & Kalender Ketersediaan",
+            "[Positif] membuka detail kamar menampilkan info, fasilitas, dan tombol pesan"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1114,
+          "state": "passed",
+          "title": [
+            "UI SF-05: Katalog, Detail Kamar & Kalender Ketersediaan",
+            "[Positif] navigasi bulan pada kalender ketersediaan di detail kamar"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1593,
+          "state": "passed",
+          "title": [
+            "UI SF-05: Katalog, Detail Kamar & Kalender Ketersediaan",
+            "[Negatif] membuka detail kamar berstatus Maintenance menampilkan pesan tidak tersedia"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:07.481Z",
+        "end": "2026-12-15T04:33:17.005Z",
+        "duration": 9524
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_alur_login_gate_redirect_booking_-_konfirmasi_pemesanan_-_halaman_pembayaran",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-06-booking.cy.js\\PASS--_Positif_alur_login_gate_redirect_booking_-_konfirmasi_pemesanan_-_halaman_pembayaran.png",
+          "takenAt": "2026-12-15T04:33:11.026Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_halaman_booking_menghitung_otomatis_durasi_menginap_dan_total_pembayaran",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-06-booking.cy.js\\PASS--_Positif_halaman_booking_menghitung_otomatis_durasi_menginap_dan_total_pembayaran.png",
+          "takenAt": "2026-12-15T04:33:13.027Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_mengakses_URL_booking_roomId_tanpa_login_diarahkan_ke_login",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-06-booking.cy.js\\PASS--_Negatif_mengakses_URL_booking_roomId_tanpa_login_diarahkan_ke_login.png",
+          "takenAt": "2026-12-15T04:33:13.700Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_memesan_kamar_saat_unit_sudah_penuh_di_tanggal_sama_ditolak_409_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-06-booking.cy.js\\PASS--_Negatif_memesan_kamar_saat_unit_sudah_penuh_di_tanggal_sama_ditolak_409_.png",
+          "takenAt": "2026-12-15T04:33:16.493Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-06-booking.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:16.745Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-06-booking.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-06-booking",
+        "name": "sf-06-booking.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-06-booking.cy.js"
+      },
+      "stats": {
+        "duration": 9530,
+        "endedAt": "2026-12-15T04:33:17.004Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:07.474Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3925,
+          "state": "passed",
+          "title": [
+            "UI SF-06: Pemesanan Kamar, Login Gate & Anti-Bentrok",
+            "[Positif] alur login gate redirect booking -> konfirmasi pemesanan -> halaman pembayaran"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1985,
+          "state": "passed",
+          "title": [
+            "UI SF-06: Pemesanan Kamar, Login Gate & Anti-Bentrok",
+            "[Positif] halaman /booking menghitung otomatis durasi menginap dan total pembayaran"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 665,
+          "state": "passed",
+          "title": [
+            "UI SF-06: Pemesanan Kamar, Login Gate & Anti-Bentrok",
+            "[Negatif] mengakses URL /booking/:roomId tanpa login diarahkan ke /login"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2911,
+          "state": "passed",
+          "title": [
+            "UI SF-06: Pemesanan Kamar, Login Gate & Anti-Bentrok",
+            "[Negatif] memesan kamar saat unit sudah penuh di tanggal sama ditolak (409)"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 3,
+        "passes": 3,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:18.407Z",
+        "end": "2026-12-15T04:33:29.675Z",
+        "duration": 11268
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_webhook_settlement_mengonfirmasi_pembayaran_dan_UI_payment_menampilkan_Tagihan_Lunas",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-07-payment.cy.js\\PASS--_Positif_webhook_settlement_mengonfirmasi_pembayaran_dan_UI_payment_menampilkan_Tagihan_Lunas.png",
+          "takenAt": "2026-12-15T04:33:22.438Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_pembatalan_manual_pesanan_Pending_melalui_modal_konfirmasi_melepas_kamar",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-07-payment.cy.js\\PASS--_Positif_pembatalan_manual_pesanan_Pending_melalui_modal_konfirmasi_melepas_kamar.png",
+          "takenAt": "2026-12-15T04:33:25.818Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_tamu_lain_dilarang_membuka_halaman_pembayaran_reservasi_milik_pengguna_lain",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-07-payment.cy.js\\PASS--_Negatif_tamu_lain_dilarang_membuka_halaman_pembayaran_reservasi_milik_pengguna_lain.png",
+          "takenAt": "2026-12-15T04:33:29.102Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-07-payment.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:29.348Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-07-payment.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-07-payment",
+        "name": "sf-07-payment.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-07-payment.cy.js"
+      },
+      "stats": {
+        "duration": 11268,
+        "endedAt": "2026-12-15T04:33:29.670Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:18.402Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4332,
+          "state": "passed",
+          "title": [
+            "UI SF-07: Pembayaran Daring, Webhook Settlement & Pembatalan",
+            "[Positif] webhook settlement mengonfirmasi pembayaran dan UI /payment menampilkan Tagihan Lunas"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3494,
+          "state": "passed",
+          "title": [
+            "UI SF-07: Pembayaran Daring, Webhook Settlement & Pembatalan",
+            "[Positif] pembatalan manual pesanan Pending melalui modal konfirmasi melepas kamar"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3405,
+          "state": "passed",
+          "title": [
+            "UI SF-07: Pembayaran Daring, Webhook Settlement & Pembatalan",
+            "[Negatif] tamu lain dilarang membuka halaman pembayaran reservasi milik pengguna lain"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:31.185Z",
+        "end": "2026-12-15T04:33:44.779Z",
+        "duration": 13594
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_riwayat_reservasi_dengan_filter_tab_status_dan_tiket_check-in_digital_aktif_setelah_lunas",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-08-reservations-ticket.cy.js\\PASS--_Positif_riwayat_reservasi_dengan_filter_tab_status_dan_tiket_check-in_digital_aktif_setelah_lunas.png",
+          "takenAt": "2026-12-15T04:33:35.596Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_kode_booking_disembunyikan_selama_reservasi_masih_berstatus_Pending",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-08-reservations-ticket.cy.js\\PASS--_Positif_kode_booking_disembunyikan_selama_reservasi_masih_berstatus_Pending.png",
+          "takenAt": "2026-12-15T04:33:38.318Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_pengguna_yang_belum_punya_reservasi_melihat_pesan_kosong_di_reservations",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-08-reservations-ticket.cy.js\\PASS--_Negatif_pengguna_yang_belum_punya_reservasi_melihat_pesan_kosong_di_reservations.png",
+          "takenAt": "2026-12-15T04:33:40.668Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_tamu_lain_dilarang_melihat_detail_tiket_reservasi_milik_pengguna_lain",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-08-reservations-ticket.cy.js\\PASS--_Negatif_tamu_lain_dilarang_melihat_detail_tiket_reservasi_milik_pengguna_lain.png",
+          "takenAt": "2026-12-15T04:33:43.895Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-08-reservations-ticket.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:44.301Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-08-reservations-ticket.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-08-reservations-ticket",
+        "name": "sf-08-reservations-ticket.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-08-reservations-ticket.cy.js"
+      },
+      "stats": {
+        "duration": 13606,
+        "endedAt": "2026-12-15T04:33:44.775Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:31.169Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4713,
+          "state": "passed",
+          "title": [
+            "UI SF-08: Riwayat Reservasi & Tiket Check-in Digital",
+            "[Positif] riwayat reservasi dengan filter tab status dan tiket check-in digital aktif setelah lunas"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2724,
+          "state": "passed",
+          "title": [
+            "UI SF-08: Riwayat Reservasi & Tiket Check-in Digital",
+            "[Positif] kode booking disembunyikan selama reservasi masih berstatus Pending"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2284,
+          "state": "passed",
+          "title": [
+            "UI SF-08: Riwayat Reservasi & Tiket Check-in Digital",
+            "[Negatif] pengguna yang belum punya reservasi melihat pesan kosong di /reservations"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3840,
+          "state": "passed",
+          "title": [
+            "UI SF-08: Riwayat Reservasi & Tiket Check-in Digital",
+            "[Negatif] tamu lain dilarang melihat detail tiket reservasi milik pengguna lain"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 2,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:46.125Z",
+        "end": "2026-12-15T04:33:53.938Z",
+        "duration": 7813
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_mengunduh_file_invoice_PDF_pada_reservasi_yang_sudah_Settlement",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-09-invoice.cy.js\\PASS--_Positif_mengunduh_file_invoice_PDF_pada_reservasi_yang_sudah_Settlement.png",
+          "takenAt": "2026-12-15T04:33:50.585Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_tombol_unduh_invoice_tidak_tersedia_saat_Pending_dan_API_menolak_akses_invoice",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-09-invoice.cy.js\\PASS--_Negatif_tombol_unduh_invoice_tidak_tersedia_saat_Pending_dan_API_menolak_akses_invoice.png",
+          "takenAt": "2026-12-15T04:33:53.400Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-09-invoice.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:53.654Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-09-invoice.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-09-invoice",
+        "name": "sf-09-invoice.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-09-invoice.cy.js"
+      },
+      "stats": {
+        "duration": 7813,
+        "endedAt": "2026-12-15T04:33:53.934Z",
+        "failures": 0,
+        "passes": 2,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:46.121Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4840,
+          "state": "passed",
+          "title": [
+            "UI SF-09: Unduh Invoice PDF",
+            "[Positif] mengunduh file invoice PDF pada reservasi yang sudah Settlement"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2947,
+          "state": "passed",
+          "title": [
+            "UI SF-09: Unduh Invoice PDF",
+            "[Negatif] tombol unduh invoice tidak tersedia saat Pending dan API menolak akses invoice"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 2,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:33:55.454Z",
+        "end": "2026-12-15T04:33:59.618Z",
+        "duration": 4164
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_tombol_Keluar_mengakhiri_sesi_dan_mengarahkan_pengguna_ke_landing_page",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-10-logout.cy.js\\PASS--_Positif_tombol_Keluar_mengakhiri_sesi_dan_mengarahkan_pengguna_ke_landing_page.png",
+          "takenAt": "2026-12-15T04:33:57.221Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_token_rusak_atau_tidak_valid_di_localStorage_membuat_rute_terproteksi_mengarahkan_ke_login",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-10-logout.cy.js\\PASS--_Negatif_token_rusak_atau_tidak_valid_di_localStorage_membuat_rute_terproteksi_mengarahkan_ke_login.png",
+          "takenAt": "2026-12-15T04:33:59.068Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-10-logout.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:33:59.311Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-10-logout.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-10-logout",
+        "name": "sf-10-logout.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-10-logout.cy.js"
+      },
+      "stats": {
+        "duration": 4160,
+        "endedAt": "2026-12-15T04:33:59.610Z",
+        "failures": 0,
+        "passes": 2,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:33:55.450Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2661,
+          "state": "passed",
+          "title": [
+            "UI SF-10: Sesi Profil & Logout",
+            "[Positif] tombol Keluar mengakhiri sesi dan mengarahkan pengguna ke landing page"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1469,
+          "state": "passed",
+          "title": [
+            "UI SF-10: Sesi Profil & Logout",
+            "[Negatif] token rusak atau tidak valid di localStorage membuat rute terproteksi mengarahkan ke /login"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 3,
+        "passes": 3,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:00.968Z",
+        "end": "2026-12-15T04:34:07.040Z",
+        "duration": 6072
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_admin_melihat_statistik_okupansi_jadwal_hari_ini_dan_pendapatan_di_admin",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-11-admin-dashboard-rbac.cy.js\\PASS--_Positif_admin_melihat_statistik_okupansi_jadwal_hari_ini_dan_pendapatan_di_admin.png",
+          "takenAt": "2026-12-15T04:34:02.668Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_tamu_Guest_yang_membuka_URL_admin_ditolak_dan_dialihkan_keluar",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-11-admin-dashboard-rbac.cy.js\\PASS--_Negatif_tamu_Guest_yang_membuka_URL_admin_ditolak_dan_dialihkan_keluar.png",
+          "takenAt": "2026-12-15T04:34:05.145Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_pengunjung_belum_login_yang_membuka_admin_diarahkan_ke_login",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-11-admin-dashboard-rbac.cy.js\\PASS--_Negatif_pengunjung_belum_login_yang_membuka_admin_diarahkan_ke_login.png",
+          "takenAt": "2026-12-15T04:34:06.279Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-11-admin-dashboard-rbac.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:06.714Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-11-admin-dashboard-rbac.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-11-admin-dashboard-rbac",
+        "name": "sf-11-admin-dashboard-rbac.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-11-admin-dashboard-rbac.cy.js"
+      },
+      "stats": {
+        "duration": 6073,
+        "endedAt": "2026-12-15T04:34:07.036Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:00.963Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2253,
+          "state": "passed",
+          "title": [
+            "UI SF-11: Dashboard Admin & Kontrol Hak Akses (RBAC)",
+            "[Positif] admin melihat statistik okupansi, jadwal hari ini, dan pendapatan di /admin"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2530,
+          "state": "passed",
+          "title": [
+            "UI SF-11: Dashboard Admin & Kontrol Hak Akses (RBAC)",
+            "[Negatif] tamu (Guest) yang membuka URL /admin ditolak dan dialihkan keluar"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1245,
+          "state": "passed",
+          "title": [
+            "UI SF-11: Dashboard Admin & Kontrol Hak Akses (RBAC)",
+            "[Negatif] pengunjung belum login yang membuka /admin diarahkan ke /login"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 3,
+        "passes": 3,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:08.473Z",
+        "end": "2026-12-15T04:34:19.463Z",
+        "duration": 10990
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_admin_menambah_mengubah_mengelola_unit_dan_soft-delete_kamar_via_UI",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-12-admin-rooms.cy.js\\PASS--_Positif_admin_menambah_mengubah_mengelola_unit_dan_soft-delete_kamar_via_UI.png",
+          "takenAt": "2026-12-15T04:34:13.759Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Positif_filter_status_kamar_Semua_Tersedia_dan_Perbaikan_bekerja",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-12-admin-rooms.cy.js\\PASS--_Positif_filter_status_kamar_Semua_Tersedia_dan_Perbaikan_bekerja.png",
+          "takenAt": "2026-12-15T04:34:16.061Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_menghapus_kamar_yang_masih_memiliki_reservasi_aktif_ditolak",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-12-admin-rooms.cy.js\\PASS--_Negatif_menghapus_kamar_yang_masih_memiliki_reservasi_aktif_ditolak.png",
+          "takenAt": "2026-12-15T04:34:18.872Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-12-admin-rooms.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:19.187Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-12-admin-rooms.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-12-admin-rooms",
+        "name": "sf-12-admin-rooms.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-12-admin-rooms.cy.js"
+      },
+      "stats": {
+        "duration": 10994,
+        "endedAt": "2026-12-15T04:34:19.462Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:08.468Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 5700,
+          "state": "passed",
+          "title": [
+            "UI SF-12: CRUD Kamar, Unit & Soft Delete (Admin)",
+            "[Positif] admin menambah, mengubah, mengelola unit, dan soft-delete kamar via UI"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2211,
+          "state": "passed",
+          "title": [
+            "UI SF-12: CRUD Kamar, Unit & Soft Delete (Admin)",
+            "[Positif] filter status kamar Semua, Tersedia, dan Perbaikan bekerja"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3036,
+          "state": "passed",
+          "title": [
+            "UI SF-12: CRUD Kamar, Unit & Soft Delete (Admin)",
+            "[Negatif] menghapus kamar yang masih memiliki reservasi aktif ditolak"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 2,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:20.853Z",
+        "end": "2026-12-15T04:34:27.597Z",
+        "duration": 6744
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_admin_menambah_mengubah_dan_menghapus_fasilitas_via_UI",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-13-admin-facilities.cy.js\\PASS--_Positif_admin_menambah_mengubah_dan_menghapus_fasilitas_via_UI.png",
+          "takenAt": "2026-12-15T04:34:24.927Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_admin_gagal_menambah_fasilitas_dengan_nama_duplikat_AC_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-13-admin-facilities.cy.js\\PASS--_Negatif_admin_gagal_menambah_fasilitas_dengan_nama_duplikat_AC_.png",
+          "takenAt": "2026-12-15T04:34:27.000Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-13-admin-facilities.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:27.296Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-13-admin-facilities.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-13-admin-facilities",
+        "name": "sf-13-admin-facilities.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-13-admin-facilities.cy.js"
+      },
+      "stats": {
+        "duration": 6753,
+        "endedAt": "2026-12-15T04:34:27.594Z",
+        "failures": 0,
+        "passes": 2,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:20.841Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4448,
+          "state": "passed",
+          "title": [
+            "UI SF-13: CRUD Fasilitas (Admin)",
+            "[Positif] admin menambah, mengubah, dan menghapus fasilitas via UI"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2281,
+          "state": "passed",
+          "title": [
+            "UI SF-13: CRUD Fasilitas (Admin)",
+            "[Negatif] admin gagal menambah fasilitas dengan nama duplikat (AC)"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 2,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:29.068Z",
+        "end": "2026-12-15T04:34:34.885Z",
+        "duration": 5817
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_admin_mengunggah_2_foto_PNG_menetapkan_foto_utama_dan_menghapus_foto_via_UI",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-14-admin-gallery.cy.js\\PASS--_Positif_admin_mengunggah_2_foto_PNG_menetapkan_foto_utama_dan_menghapus_foto_via_UI.png",
+          "takenAt": "2026-12-15T04:34:32.157Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_tombol_unggah_tersembunyi_saat_belum_ada_file_dan_server_menolak_upload_kosong_non-gambar",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-14-admin-gallery.cy.js\\PASS--_Negatif_tombol_unggah_tersembunyi_saat_belum_ada_file_dan_server_menolak_upload_kosong_non-gambar.png",
+          "takenAt": "2026-12-15T04:34:34.308Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-14-admin-gallery.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:34.622Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-14-admin-gallery.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-14-admin-gallery",
+        "name": "sf-14-admin-gallery.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-14-admin-gallery.cy.js"
+      },
+      "stats": {
+        "duration": 5824,
+        "endedAt": "2026-12-15T04:34:34.882Z",
+        "failures": 0,
+        "passes": 2,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:29.058Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3461,
+          "state": "passed",
+          "title": [
+            "UI SF-14: Galeri Foto Kamar (Admin)",
+            "[Positif] admin mengunggah 2 foto PNG, menetapkan foto utama, dan menghapus foto via UI"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2340,
+          "state": "passed",
+          "title": [
+            "UI SF-14: Galeri Foto Kamar (Admin)",
+            "[Negatif] tombol unggah tersembunyi saat belum ada file dan server menolak upload kosong / non-gambar"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 2,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:36.227Z",
+        "end": "2026-12-15T04:34:43.242Z",
+        "duration": 7015
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_admin_mencari_kode_booking_dan_membuka_modal_detail_di_admin_reservations",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-15-admin-reservations.cy.js\\PASS--_Positif_admin_mencari_kode_booking_dan_membuka_modal_detail_di_admin_reservations.png",
+          "takenAt": "2026-12-15T04:34:40.305Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_pencarian_reservasi_dengan_kata_kunci_tidak_cocok_menampilkan_state_kosong",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-15-admin-reservations.cy.js\\PASS--_Negatif_pencarian_reservasi_dengan_kata_kunci_tidak_cocok_menampilkan_state_kosong.png",
+          "takenAt": "2026-12-15T04:34:42.532Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-15-admin-reservations.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:42.881Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-15-admin-reservations.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-15-admin-reservations",
+        "name": "sf-15-admin-reservations.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-15-admin-reservations.cy.js"
+      },
+      "stats": {
+        "duration": 7017,
+        "endedAt": "2026-12-15T04:34:43.240Z",
+        "failures": 0,
+        "passes": 2,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:36.223Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4495,
+          "state": "passed",
+          "title": [
+            "UI SF-15: Monitoring Reservasi Masuk (Admin)",
+            "[Positif] admin mencari kode booking dan membuka modal detail di /admin/reservations"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2498,
+          "state": "passed",
+          "title": [
+            "UI SF-15: Monitoring Reservasi Masuk (Admin)",
+            "[Negatif] pencarian reservasi dengan kata kunci tidak cocok menampilkan state kosong"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 4,
+        "passes": 4,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-12-15T04:34:44.833Z",
+        "end": "2026-12-15T04:34:57.253Z",
+        "duration": 12420
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": "PASS--_Positif_verifikasi_kode_booking_valid_hari_ini_lalu_proses_Check-in_dan_Check-out_via_UI",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-16-admin-checkin.cy.js\\PASS--_Positif_verifikasi_kode_booking_valid_hari_ini_lalu_proses_Check-in_dan_Check-out_via_UI.png",
+          "takenAt": "2026-12-15T04:34:48.879Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_verifikasi_kode_booking_yang_tidak_terdaftar_menampilkan_pesan_tidak_ditemukan",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-16-admin-checkin.cy.js\\PASS--_Negatif_verifikasi_kode_booking_yang_tidak_terdaftar_menampilkan_pesan_tidak_ditemukan.png",
+          "takenAt": "2026-12-15T04:34:50.859Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_reservasi_berstatus_Pending_belum_bayar_tidak_diizinkan_Check-in",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-16-admin-checkin.cy.js\\PASS--_Negatif_reservasi_berstatus_Pending_belum_bayar_tidak_diizinkan_Check-in.png",
+          "takenAt": "2026-12-15T04:34:53.711Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_reservasi_Confirmed_dengan_tanggal_Check-in_mendatang_ditolak_Check-in_hari_ini_BR-10_",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-16-admin-checkin.cy.js\\PASS--_Negatif_reservasi_Confirmed_dengan_tanggal_Check-in_mendatang_ditolak_Check-in_hari_ini_BR-10_.png",
+          "takenAt": "2026-12-15T04:34:56.606Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-16-admin-checkin.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:34:56.957Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-16-admin-checkin.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-16-admin-checkin",
+        "name": "sf-16-admin-checkin.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-16-admin-checkin.cy.js"
+      },
+      "stats": {
+        "duration": 12426,
+        "endedAt": "2026-12-15T04:34:57.252Z",
+        "failures": 0,
+        "passes": 4,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:44.826Z",
+        "suites": 1,
+        "tests": 4
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 4430,
+          "state": "passed",
+          "title": [
+            "UI SF-16: Check-in & Check-out Tamu (Admin)",
+            "[Positif] verifikasi kode booking valid hari ini lalu proses Check-in dan Check-out via UI"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1895,
+          "state": "passed",
+          "title": [
+            "UI SF-16: Check-in & Check-out Tamu (Admin)",
+            "[Negatif] verifikasi kode booking yang tidak terdaftar menampilkan pesan tidak ditemukan"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2827,
+          "state": "passed",
+          "title": [
+            "UI SF-16: Check-in & Check-out Tamu (Admin)",
+            "[Negatif] reservasi berstatus Pending (belum bayar) tidak diizinkan Check-in"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 3239,
+          "state": "passed",
+          "title": [
+            "UI SF-16: Check-in & Check-out Tamu (Admin)",
+            "[Negatif] reservasi Confirmed dengan tanggal Check-in mendatang ditolak Check-in hari ini (BR-10)"
+          ]
+        }
+      ],
+      "video": null
+    },
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 2,
+        "passes": 1,
+        "pending": 0,
+        "failures": 1,
+        "start": "2026-12-15T04:34:58.510Z",
+        "end": "2026-12-15T04:35:04.908Z",
+        "duration": 6398
+      },
+      "screenshots": [
+        {
+          "height": 624,
+          "name": null,
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-17-admin-reports.cy.js\\UI SF-17 Laporan Pendapatan Bulanan (Admin) -- [Positif] admin melihat rekap pendapatan bulanan dan mengekspor laporan CSV (failed).png",
+          "takenAt": "2026-12-15T04:35:01.503Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "PASS--_Negatif_memilih_periode_bulan_tanpa_transaksi_lunas_menampilkan_pesan_belum_ada_data",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-17-admin-reports.cy.js\\PASS--_Negatif_memilih_periode_bulan_tanpa_transaksi_lunas_menampilkan_pesan_belum_ada_data.png",
+          "takenAt": "2026-12-15T04:35:04.062Z",
+          "width": 1262
+        },
+        {
+          "height": 624,
+          "name": "SUMMARY",
+          "path": "C:\\homestay\\reports\\cypress\\2026-12-15T04-31-49-396Z\\screenshots\\ui\\sf-17-admin-reports.cy.js\\SUMMARY.png",
+          "takenAt": "2026-12-15T04:35:04.526Z",
+          "width": 1262
+        }
+      ],
+      "spec": {
+        "absolute": "C:/homestay/cypress/e2e/ui/sf-17-admin-reports.cy.js",
+        "fileExtension": ".js",
+        "fileName": "sf-17-admin-reports",
+        "name": "sf-17-admin-reports.cy.js",
+        "relative": "cypress\\e2e\\ui\\sf-17-admin-reports.cy.js"
+      },
+      "stats": {
+        "duration": 6399,
+        "endedAt": "2026-12-15T04:35:04.900Z",
+        "failures": 1,
+        "passes": 1,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-15T04:34:58.501Z",
+        "suites": 1,
+        "tests": 2
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "failed"
+            }
+          ],
+          "displayError": "AssertionError: expected null to be a string\n    at applyChainer (http://localhost:5173/__cypress/runner/cypress_runner.js:99763:26)\n    at <unknown> (http://localhost:5173/__cypress/runner/cypress_runner.js:99816:16)\n    at arrayReduce (http://localhost:5173/__cypress/runner/cypress_runner.js:18265:21)\n    at lodash.reduce (http://localhost:5173/__cypress/runner/cypress_runner.js:27347:14)\n    at applyChainers (http://localhost:5173/__cypress/runner/cypress_runner.js:99794:68)\n    at tryCatcher (http://localhost:5173/__cypress/runner/cypress_runner.js:1364:23)\n    at Promise.attempt.Promise.try (http://localhost:5173/__cypress/runner/cypress_runner.js:3872:29)\n    at Context.shouldFn (http://localhost:5173/__cypress/runner/cypress_runner.js:99820:66)\n    at Context.should (http://localhost:5173/__cypress/runner/cypress_runner.js:99836:23)\n    at wrapped (http://localhost:5173/__cypress/runner/cypress_runner.js:133497:19)\n    at <unknown> (http://localhost:5173/__cypress/runner/cypress_runner.js:140875:15)\n    at tryCatcher (http://localhost:5173/__cypress/runner/cypress_runner.js:1364:23)\n    at Promise._settlePromiseFromHandler (http://localhost:5173/__cypress/runner/cypress_runner.js:1076:31)\n    at Promise._settlePromise (http://localhost:5173/__cypress/runner/cypress_runner.js:1133:18)\n    at Promise._settlePromiseCtx (http://localhost:5173/__cypress/runner/cypress_runner.js:1170:10)\n    at _drainQueueStep (http://localhost:5173/__cypress/runner/cypress_runner.js:1968:12)\n    at _drainQueue (http://localhost:5173/__cypress/runner/cypress_runner.js:1957:9)\n    at Async._drainQueues (http://localhost:5173/__cypress/runner/cypress_runner.js:1973:5)\n    at Async.drainQueues (http://localhost:5173/__cypress/runner/cypress_runner.js:1843:14)",
+          "duration": 3843,
+          "state": "failed",
+          "title": [
+            "UI SF-17: Laporan Pendapatan Bulanan (Admin)",
+            "[Positif] admin melihat rekap pendapatan bulanan dan mengekspor laporan CSV"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 2512,
+          "state": "passed",
+          "title": [
+            "UI SF-17: Laporan Pendapatan Bulanan (Admin)",
+            "[Negatif] memilih periode bulan tanpa transaksi lunas menampilkan pesan belum ada data"
+          ]
+        }
+      ],
+      "video": null
+    }
+  ],
+  "startedTestsAt": "2026-12-15T04:32:05.338Z",
+  "totalDuration": 150249,
+  "totalFailed": 1,
+  "totalPassed": 71,
+  "totalPending": 0,
+  "totalSkipped": 0,
+  "totalSuites": 23,
+  "totalTests": 72
+}
